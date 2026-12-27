@@ -1,0 +1,44 @@
+name: Sync public AI skills
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/sync-skills.yml"
+      - "scripts/sync-skills.mjs"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-public-skills
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out portfolio
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Discover public repositories containing SKILL.md
+        run: node scripts/sync-skills.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit updated skills list
+        run: |
+          if git diff --quiet -- skills.json; then
+            echo "No portfolio changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add skills.json
+          git commit -m "chore: sync public AI skills"
+          git push
