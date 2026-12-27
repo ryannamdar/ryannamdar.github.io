@@ -1,25 +1,58 @@
 # Ryannamdar — Open-Source AI Skills
 
-Official portfolio for a growing collection of free, open-source AI skills.
+**Practical AI assistants. Open source. Free to explore and use.**
 
-**Website:** https://ryannamdar.github.io  
-**GitHub:** https://github.com/ryannamdar
+Welcome! This project brings together a collection of AI skills designed to help people work smarter, create better content, research confidently, build software, automate tasks, grow businesses, and learn new skills.
 
-## Publish with GitHub Pages
+🌐 **Explore the portfolio:** [ryannamdar.github.io](https://ryannamdar.github.io)  
+👨‍💻 **Browse all projects:** [github.com/ryannamdar](https://github.com/ryannamdar)
 
-This repository is named `ryannamdar.github.io`, so GitHub Pages can serve the site at the URL above.
+## Explore the skills
 
-1. Open the repository's **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch **main** and folder **/(root)**, then save.
-4. Wait for the Pages deployment to complete. GitHub will show the published URL in Settings → Pages.
+### Build, code & automate
+- [AutoFlow AI](https://github.com/ryannamdar/autoflow-ai-skill) — Design workflows, integrations, and practical AI agents.
+- [CodePilot AI](https://github.com/ryannamdar/codepilot-ai-skill) — Plan, build, debug, review, and ship software.
+- [TokenWise](https://github.com/ryannamdar/tokenwise-ai-skill) — Work efficiently while reducing unnecessary token usage.
 
-The site is a static HTML page with responsive styling and client-side search/category filters. No build step, paid hosting, or external JavaScript dependency is required.
+### Research, thinking & productivity
+- [DeepResearch AI](https://github.com/ryannamdar/deepresearch-ai-skill) — Investigate topics, verify claims, and produce evidence-based research.
+- [PartnerMind AI](https://github.com/ryannamdar/partnermind-ai-skill) — Think through ideas, make decisions, and turn goals into action.
+- [IconicMinds AI](https://github.com/ryannamdar/iconicminds-ai-skill) — Explore problems through documented ideas and frameworks from influential thinkers.
+- [PromptMaster](https://github.com/ryannamdar/promptmaster-ai-skill) — Create, improve, and evaluate prompts for AI systems.
 
-## Update the portfolio
+### Content & communication
+- [Faceless YouTube Creator](https://github.com/ryannamdar/faceless-youtube-creator) — Develop faceless video concepts, scripts, visuals, and channel strategies.
+- [ViralContent AI](https://github.com/ryannamdar/viralcontent-ai-skill) — Plan and create platform-aware social media content.
+- [GlobalWriter AI](https://github.com/ryannamdar/globalwriter-ai-skill) — Translate, localize, edit, and improve multilingual content.
+- [EnglishCoach AI](https://github.com/ryannamdar/englishcoach-ai-skill) — Practice English with adaptive lessons, conversation, listening, and speaking activities.
 
-Edit `index.html` to add or update skill cards. Keep each card's category, short description, and repository URL accurate.
+### Business & growth
+- [SalesPilot AI](https://github.com/ryannamdar/salespilot-ai-skill) — Improve prospecting, sales conversations, and pipeline execution.
+- [EcomGenius AI](https://github.com/ryannamdar/ecomgenius-ai-skill) — Research products, improve online stores, and develop e-commerce growth strategies.
 
-## License
+## How to use a skill
 
-The portfolio website source is released under the MIT License. Individual skill repositories may have their own license files; check each repository for its terms.
+1. Choose a project from the portfolio or the list above.
+2. Open its repository and read the `README.md` for an overview.
+3. Open `SKILL.md` for the skill's instructions and capabilities.
+4. Use those instructions with an AI platform or agent that supports custom skills or system instructions. Follow that platform's own setup guidance.
+
+Each project has its own examples and supporting resources where applicable. Check its repository for the latest instructions.
+
+## Open source
+
+These projects are shared publicly so developers, creators, students, and businesses can explore them, use them, and contribute.
+
+- Free to access.
+- Open source under the license shown in each repository (most projects use MIT).
+- Contributions, suggestions, and issue reports are welcome.
+
+## Get in touch
+
+Questions, feedback, or collaboration ideas?
+
+**Email:** [namdarryan49@gmail.com](mailto:namdarryan49@gmail.com)
+
+---
+
+*Built to make useful AI capabilities more accessible. Explore the skills, try them in your workflow, and share feedback.*
