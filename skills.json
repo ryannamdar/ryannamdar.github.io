@@ -1,0 +1,119 @@
+[
+  {
+    "name": "TokenWise",
+    "category": "Productivity",
+    "icon": "⚡",
+    "description": "Use AI more efficiently with concise outputs, lower token waste, and practical quality-preserving workflows.",
+    "url": "https://github.com/ryannamdar/tokenwise-ai-skill",
+    "slug": "tokenwise-ai-skill",
+    "updatedAt": null
+  },
+  {
+    "name": "Faceless YouTube Creator",
+    "category": "Content Creation",
+    "icon": "▶️",
+    "description": "Plan and produce faceless YouTube videos, from channel strategy and scripts to visuals, SEO, and Shorts.",
+    "url": "https://github.com/ryannamdar/faceless-youtube-creator",
+    "slug": "faceless-youtube-creator",
+    "updatedAt": null
+  },
+  {
+    "name": "PromptMaster",
+    "category": "Productivity",
+    "icon": "✍️",
+    "description": "Design, improve, debug, and evaluate prompts for writing, coding, research, agents, and creative AI.",
+    "url": "https://github.com/ryannamdar/promptmaster-ai-skill",
+    "slug": "promptmaster-ai-skill",
+    "updatedAt": null
+  },
+  {
+    "name": "AutoFlow AI",
+    "category": "Automation",
+    "icon": "⚙️",
+    "description": "Design reliable business automations and AI agents with APIs, webhooks, approvals, and monitoring.",
+    "url": "https://github.com/ryannamdar/autoflow-ai-skill",
+    "slug": "autoflow-ai-skill",
+    "updatedAt": null
+  },
+  {
+    "name": "CodePilot AI",
+    "category": "Development",
+    "icon": "⌘",
+    "description": "A software-engineering partner for architecture, implementation, debugging, testing, reviews, and releases.",
+    "url": "https://github.com/ryannamdar/codepilot-ai-skill",
+    "slug": "codepilot-ai-skill",
+    "updatedAt": null
+  },
+  {
+    "name": "DeepResearch AI",
+    "category": "Research",
+    "icon": "🔎",
+    "description": "Conduct rigorous research, verify claims, assess sources, and turn evidence into clear reports.",
+    "url": "https://github.com/ryannamdar/deepresearch-ai-skill",
+    "slug": "deepresearch-ai-skill",
+    "updatedAt": null
+  },
+  {
+    "name": "ViralContent AI",
+    "category": "Content Creation",
+    "icon": "🚀",
+    "description": "Create platform-aware social content, hooks, scripts, captions, calendars, and performance reviews.",
+    "url": "https://github.com/ryannamdar/viralcontent-ai-skill",
+    "slug": "viralcontent-ai-skill",
+    "updatedAt": null
+  },
+  {
+    "name": "GlobalWriter AI",
+    "category": "Writing & Language",
+    "icon": "🌍",
+    "description": "Translate, localize, proofread, and adapt multilingual content while preserving meaning and tone.",
+    "url": "https://github.com/ryannamdar/globalwriter-ai-skill",
+    "slug": "globalwriter-ai-skill",
+    "updatedAt": null
+  },
+  {
+    "name": "PartnerMind AI",
+    "category": "Strategy",
+    "icon": "🤝",
+    "description": "A thinking and execution partner for goals, decisions, creative exploration, and meaningful progress.",
+    "url": "https://github.com/ryannamdar/partnermind-ai-skill",
+    "slug": "partnermind-ai-skill",
+    "updatedAt": null
+  },
+  {
+    "name": "IconicMinds AI",
+    "category": "Strategy",
+    "icon": "💡",
+    "description": "Explore evidence-grounded perspectives inspired by influential thinkers and compare their frameworks.",
+    "url": "https://github.com/ryannamdar/iconicminds-ai-skill",
+    "slug": "iconicminds-ai-skill",
+    "updatedAt": null
+  },
+  {
+    "name": "SalesPilot AI",
+    "category": "Business",
+    "icon": "📈",
+    "description": "Improve ethical B2B sales through prospect research, outreach, discovery, qualification, and deal reviews.",
+    "url": "https://github.com/ryannamdar/salespilot-ai-skill",
+    "slug": "salespilot-ai-skill",
+    "updatedAt": null
+  },
+  {
+    "name": "EcomGenius AI",
+    "category": "Business",
+    "icon": "🛍️",
+    "description": "Build better e-commerce decisions with product research, store audits, conversion, and unit economics.",
+    "url": "https://github.com/ryannamdar/ecomgenius-ai-skill",
+    "slug": "ecomgenius-ai-skill",
+    "updatedAt": null
+  },
+  {
+    "name": "EnglishCoach AI",
+    "category": "Writing & Language",
+    "icon": "🎓",
+    "description": "An adaptive English tutor for conversation, grammar, vocabulary, pronunciation, listening, and exam practice.",
+    "url": "https://github.com/ryannamdar/englishcoach-ai-skill",
+    "slug": "englishcoach-ai-skill",
+    "updatedAt": null
+  }
+]
