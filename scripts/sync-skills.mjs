@@ -8,6 +8,12 @@ const headers = {
   ...(process.env.GITHUB_TOKEN ? { Authorization: 'Bearer ' + process.env.GITHUB_TOKEN } : {})
 };
 const featured = {
+  "cybershield-ai-skill": {
+    "name": "CyberShield AI",
+    "category": "Cybersecurity",
+    "icon": "🛡️",
+    "description": "Defensive cybersecurity assistant for authorized security assessments, vulnerability triage, secure coding, threat awareness, incident response, and practical risk reduction."
+  },
   "datapilot-ai-skill": {
     "name": "DataPilot AI",
     "category": "Data & Analytics",
