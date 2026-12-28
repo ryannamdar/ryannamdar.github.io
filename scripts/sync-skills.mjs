@@ -8,6 +8,12 @@ const headers = {
   ...(process.env.GITHUB_TOKEN ? { Authorization: 'Bearer ' + process.env.GITHUB_TOKEN } : {})
 };
 const featured = {
+  "legalmind-ai-skill": {
+    "name": "LegalMind AI",
+    "category": "Legal & Compliance",
+    "icon": "⚖️",
+    "description": "Jurisdiction-aware legal research and document assistant for contract analysis, legal drafting, policy reviews, and plain-language legal explanations."
+  },
   "cybershield-ai-skill": {
     "name": "CyberShield AI",
     "category": "Cybersecurity",
