@@ -1,5 +1,14 @@
 [
   {
+    "name": "DataPilot AI",
+    "category": "Data & Analytics",
+    "icon": "📊",
+    "description": "Analyze datasets and spreadsheets, clean data, write SQL, uncover trends, create visualizations, and deliver evidence-based business insights.",
+    "url": "https://github.com/ryannamdar/datapilot-ai-skill",
+    "slug": "datapilot-ai-skill",
+    "updatedAt": "2026-12-28T20:34:46Z"
+  },
+  {
     "name": "SupportPilot AI",
     "category": "Customer Support",
     "icon": "🎧",
