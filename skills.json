@@ -1,21 +1,21 @@
 [
   {
-    "name": "TokenWise",
-    "category": "Productivity",
-    "icon": "⚡",
-    "description": "Use AI more efficiently with concise outputs, lower token waste, and practical quality-preserving workflows.",
-    "url": "https://github.com/ryannamdar/tokenwise-ai-skill",
-    "slug": "tokenwise-ai-skill",
-    "updatedAt": null
-  },
-  {
     "name": "Faceless YouTube Creator",
     "category": "Content Creation",
     "icon": "▶️",
     "description": "Plan and produce faceless YouTube videos, from channel strategy and scripts to visuals, SEO, and Shorts.",
     "url": "https://github.com/ryannamdar/faceless-youtube-creator",
     "slug": "faceless-youtube-creator",
-    "updatedAt": null
+    "updatedAt": "2026-12-27T22:11:40Z"
+  },
+  {
+    "name": "TokenWise",
+    "category": "Productivity",
+    "icon": "⚡",
+    "description": "Use AI more efficiently with concise outputs, lower token waste, and practical quality-preserving workflows.",
+    "url": "https://github.com/ryannamdar/tokenwise-ai-skill",
+    "slug": "tokenwise-ai-skill",
+    "updatedAt": "2026-12-27T22:11:40Z"
   },
   {
     "name": "PromptMaster",
@@ -24,7 +24,7 @@
     "description": "Design, improve, debug, and evaluate prompts for writing, coding, research, agents, and creative AI.",
     "url": "https://github.com/ryannamdar/promptmaster-ai-skill",
     "slug": "promptmaster-ai-skill",
-    "updatedAt": null
+    "updatedAt": "2026-12-27T22:11:39Z"
   },
   {
     "name": "AutoFlow AI",
@@ -33,7 +33,7 @@
     "description": "Design reliable business automations and AI agents with APIs, webhooks, approvals, and monitoring.",
     "url": "https://github.com/ryannamdar/autoflow-ai-skill",
     "slug": "autoflow-ai-skill",
-    "updatedAt": null
+    "updatedAt": "2026-12-27T22:11:37Z"
   },
   {
     "name": "CodePilot AI",
@@ -42,7 +42,7 @@
     "description": "A software-engineering partner for architecture, implementation, debugging, testing, reviews, and releases.",
     "url": "https://github.com/ryannamdar/codepilot-ai-skill",
     "slug": "codepilot-ai-skill",
-    "updatedAt": null
+    "updatedAt": "2026-12-27T22:11:36Z"
   },
   {
     "name": "DeepResearch AI",
@@ -51,7 +51,7 @@
     "description": "Conduct rigorous research, verify claims, assess sources, and turn evidence into clear reports.",
     "url": "https://github.com/ryannamdar/deepresearch-ai-skill",
     "slug": "deepresearch-ai-skill",
-    "updatedAt": null
+    "updatedAt": "2026-12-27T22:11:35Z"
   },
   {
     "name": "ViralContent AI",
@@ -60,16 +60,7 @@
     "description": "Create platform-aware social content, hooks, scripts, captions, calendars, and performance reviews.",
     "url": "https://github.com/ryannamdar/viralcontent-ai-skill",
     "slug": "viralcontent-ai-skill",
-    "updatedAt": null
-  },
-  {
-    "name": "GlobalWriter AI",
-    "category": "Writing & Language",
-    "icon": "🌍",
-    "description": "Translate, localize, proofread, and adapt multilingual content while preserving meaning and tone.",
-    "url": "https://github.com/ryannamdar/globalwriter-ai-skill",
-    "slug": "globalwriter-ai-skill",
-    "updatedAt": null
+    "updatedAt": "2026-12-27T22:11:34Z"
   },
   {
     "name": "PartnerMind AI",
@@ -78,16 +69,16 @@
     "description": "A thinking and execution partner for goals, decisions, creative exploration, and meaningful progress.",
     "url": "https://github.com/ryannamdar/partnermind-ai-skill",
     "slug": "partnermind-ai-skill",
-    "updatedAt": null
+    "updatedAt": "2026-12-27T22:11:33Z"
   },
   {
-    "name": "IconicMinds AI",
-    "category": "Strategy",
-    "icon": "💡",
-    "description": "Explore evidence-grounded perspectives inspired by influential thinkers and compare their frameworks.",
-    "url": "https://github.com/ryannamdar/iconicminds-ai-skill",
-    "slug": "iconicminds-ai-skill",
-    "updatedAt": null
+    "name": "GlobalWriter AI",
+    "category": "Writing & Language",
+    "icon": "🌍",
+    "description": "Translate, localize, proofread, and adapt multilingual content while preserving meaning and tone.",
+    "url": "https://github.com/ryannamdar/globalwriter-ai-skill",
+    "slug": "globalwriter-ai-skill",
+    "updatedAt": "2026-12-27T22:11:33Z"
   },
   {
     "name": "SalesPilot AI",
@@ -96,7 +87,16 @@
     "description": "Improve ethical B2B sales through prospect research, outreach, discovery, qualification, and deal reviews.",
     "url": "https://github.com/ryannamdar/salespilot-ai-skill",
     "slug": "salespilot-ai-skill",
-    "updatedAt": null
+    "updatedAt": "2026-12-27T21:52:48Z"
+  },
+  {
+    "name": "IconicMinds AI",
+    "category": "Strategy",
+    "icon": "💡",
+    "description": "Explore evidence-grounded perspectives inspired by influential thinkers and compare their frameworks.",
+    "url": "https://github.com/ryannamdar/iconicminds-ai-skill",
+    "slug": "iconicminds-ai-skill",
+    "updatedAt": "2026-12-27T21:52:35Z"
   },
   {
     "name": "EcomGenius AI",
@@ -105,7 +105,7 @@
     "description": "Build better e-commerce decisions with product research, store audits, conversion, and unit economics.",
     "url": "https://github.com/ryannamdar/ecomgenius-ai-skill",
     "slug": "ecomgenius-ai-skill",
-    "updatedAt": null
+    "updatedAt": "2026-12-27T21:52:33Z"
   },
   {
     "name": "EnglishCoach AI",
@@ -114,6 +114,6 @@
     "description": "An adaptive English tutor for conversation, grammar, vocabulary, pronunciation, listening, and exam practice.",
     "url": "https://github.com/ryannamdar/englishcoach-ai-skill",
     "slug": "englishcoach-ai-skill",
-    "updatedAt": null
+    "updatedAt": "2026-12-27T21:52:32Z"
   }
 ]
