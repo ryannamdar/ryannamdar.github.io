@@ -13,9 +13,10 @@ on:
 permissions:
   contents: write
 
+# Serialize sync runs instead of cancelling one while it is committing.
 concurrency:
   group: sync-public-skills
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   sync:
@@ -23,6 +24,8 @@ jobs:
     steps:
       - name: Check out portfolio
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
@@ -31,14 +34,37 @@ jobs:
         run: node scripts/sync-skills.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Commit updated skills list
+      - name: Commit updated skills list safely
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if git diff --quiet -- skills.json; then
-            echo "No portfolio changes."
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add skills.json
-          git commit -m "chore: sync public AI skills"
-          git push
+
+          # Rebuild from the latest main on each attempt. This avoids stale
+          # skills.json commits and handles concurrent manual portfolio edits.
+          for attempt in 1 2 3 4 5; do
+            echo "Sync attempt $attempt of 5"
+            git fetch origin main
+            git reset --hard origin/main
+            node scripts/sync-skills.mjs
+
+            if git diff --quiet -- skills.json; then
+              echo "No portfolio changes."
+              exit 0
+            fi
+
+            git add skills.json
+            git commit -m "chore: sync public AI skills"
+
+            if git push origin HEAD:main; then
+              echo "Portfolio skills list updated."
+              exit 0
+            fi
+
+            echo "Push raced with another main-branch update; retrying from latest main."
+            sleep $((attempt * 2))
+          done
+
+          echo "Could not push after 5 attempts."
+          exit 1
