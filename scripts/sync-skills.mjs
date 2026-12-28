@@ -8,6 +8,12 @@ const headers = {
   ...(process.env.GITHUB_TOKEN ? { Authorization: 'Bearer ' + process.env.GITHUB_TOKEN } : {})
 };
 const featured = {
+  "datapilot-ai-skill": {
+    "name": "DataPilot AI",
+    "category": "Data & Analytics",
+    "icon": "📊",
+    "description": "Analyze datasets and spreadsheets, clean data, write SQL, uncover trends, create visualizations, and deliver evidence-based business insights."
+  },
   "tokenwise-ai-skill": {
     "name": "TokenWise",
     "category": "Productivity",
