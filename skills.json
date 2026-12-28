@@ -1,5 +1,14 @@
 [
   {
+    "name": "LegalMind AI",
+    "category": "Legal & Compliance",
+    "icon": "⚖️",
+    "description": "Jurisdiction-aware legal research and document assistant for contract analysis, legal drafting, policy reviews, and plain-language legal explanations.",
+    "url": "https://github.com/ryannamdar/legalmind-ai-skill",
+    "slug": "legalmind-ai-skill",
+    "updatedAt": "2026-12-28T21:00:39Z"
+  },
+  {
     "name": "CyberShield AI",
     "category": "Cybersecurity",
     "icon": "🛡️",
