@@ -1,5 +1,14 @@
 [
   {
+    "name": "ProductPilot AI",
+    "category": "Product Management",
+    "icon": "🧭",
+    "description": "AI product management assistant for product strategy, discovery, roadmaps, PRDs, feature prioritization, user stories, product analytics, and launches.",
+    "url": "https://github.com/ryannamdar/productpilot-ai-skill",
+    "slug": "productpilot-ai-skill",
+    "updatedAt": "2026-12-28T21:06:01Z"
+  },
+  {
     "name": "LegalMind AI",
     "category": "Legal & Compliance",
     "icon": "⚖️",
