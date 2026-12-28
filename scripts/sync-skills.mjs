@@ -8,6 +8,12 @@ const headers = {
   ...(process.env.GITHUB_TOKEN ? { Authorization: 'Bearer ' + process.env.GITHUB_TOKEN } : {})
 };
 const featured = {
+  "productpilot-ai-skill": {
+    "name": "ProductPilot AI",
+    "category": "Product Management",
+    "icon": "🧭",
+    "description": "AI product management assistant for product strategy, discovery, roadmaps, PRDs, feature prioritization, user stories, product analytics, and launches."
+  },
   "legalmind-ai-skill": {
     "name": "LegalMind AI",
     "category": "Legal & Compliance",
