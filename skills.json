@@ -1,5 +1,14 @@
 [
   {
+    "name": "CyberShield AI",
+    "category": "Cybersecurity",
+    "icon": "🛡️",
+    "description": "Defensive cybersecurity assistant for authorized security assessments, vulnerability triage, secure coding, threat awareness, incident response, and practical risk reduction.",
+    "url": "https://github.com/ryannamdar/cybershield-ai-skill",
+    "slug": "cybershield-ai-skill",
+    "updatedAt": "2026-12-28T20:50:00Z"
+  },
+  {
     "name": "DataPilot AI",
     "category": "Data & Analytics",
     "icon": "📊",
