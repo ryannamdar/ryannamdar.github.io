@@ -6,7 +6,7 @@
     "description": "AI product management assistant for product strategy, discovery, roadmaps, PRDs, feature prioritization, user stories, product analytics, and launches.",
     "url": "https://github.com/ryannamdar/productpilot-ai-skill",
     "slug": "productpilot-ai-skill",
-    "updatedAt": "2026-12-28T21:06:35Z"
+    "updatedAt": "2026-12-28T21:06:48Z"
   },
   {
     "name": "LegalMind AI",
@@ -15,7 +15,7 @@
     "description": "Jurisdiction-aware legal research and document assistant for contract analysis, legal drafting, policy reviews, and plain-language legal explanations.",
     "url": "https://github.com/ryannamdar/legalmind-ai-skill",
     "slug": "legalmind-ai-skill",
-    "updatedAt": "2026-12-28T21:00:39Z"
+    "updatedAt": "2026-12-28T21:01:35Z"
   },
   {
     "name": "CyberShield AI",
@@ -24,7 +24,7 @@
     "description": "Defensive cybersecurity assistant for authorized security assessments, vulnerability triage, secure coding, threat awareness, incident response, and practical risk reduction.",
     "url": "https://github.com/ryannamdar/cybershield-ai-skill",
     "slug": "cybershield-ai-skill",
-    "updatedAt": "2026-12-28T20:50:00Z"
+    "updatedAt": "2026-12-28T20:59:26Z"
   },
   {
     "name": "DataPilot AI",
@@ -36,13 +36,13 @@
     "updatedAt": "2026-12-28T20:34:46Z"
   },
   {
-    "name": "SupportPilot AI",
-    "category": "Customer Support",
-    "icon": "🎧",
-    "description": "Handle customer support tickets, write empathetic replies, triage complaints, build knowledge bases, and improve support operations.",
+    "name": "Supportpilot",
+    "category": "Writing & Language",
+    "icon": "🌍",
+    "description": "AI-powered customer support skill for handling tickets, writing professional responses, managing complaints, building knowledge bases, and improving customer experience.",
     "url": "https://github.com/ryannamdar/supportpilot-ai-skill",
     "slug": "supportpilot-ai-skill",
-    "updatedAt": "2026-12-28T20:22:11Z"
+    "updatedAt": "2026-12-28T20:21:11Z"
   },
   {
     "name": "Faceless YouTube Creator",
