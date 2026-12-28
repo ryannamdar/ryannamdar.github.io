@@ -1,5 +1,14 @@
 [
   {
+    "name": "SupportPilot AI",
+    "category": "Customer Support",
+    "icon": "🎧",
+    "description": "Handle customer support tickets, write empathetic replies, triage complaints, build knowledge bases, and improve support operations.",
+    "url": "https://github.com/ryannamdar/supportpilot-ai-skill",
+    "slug": "supportpilot-ai-skill",
+    "updatedAt": "2026-12-28T20:22:11Z"
+  },
+  {
     "name": "Faceless YouTube Creator",
     "category": "Content Creation",
     "icon": "▶️",
