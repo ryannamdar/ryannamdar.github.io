@@ -1,5 +1,14 @@
 [
   {
+    "name": "GrowthPilot AI",
+    "category": "Growth Strategy & Marketing",
+    "icon": "📈",
+    "description": "AI-powered growth strategist for customer acquisition, retention, conversion optimization, growth experiments, marketing analytics, and business scaling.",
+    "url": "https://github.com/ryannamdar/growthpilot-ai-skill",
+    "slug": "growthpilot-ai-skill",
+    "updatedAt": "2026-12-30T21:14:19Z"
+  },
+  {
     "name": "BrandPilot AI",
     "category": "Brand Strategy & Identity",
     "icon": "✨",
