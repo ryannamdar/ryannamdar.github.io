@@ -1,5 +1,14 @@
 [
   {
+    "name": "PitchCraft AI",
+    "category": "Presentation & Storytelling",
+    "icon": "🎤",
+    "description": "AI presentation strategist for investor pitch decks, business presentations, sales proposals, slide storytelling, speaker notes, and professional presentation design.",
+    "url": "https://github.com/ryannamdar/pitchcraft-ai-skill",
+    "slug": "pitchcraft-ai-skill",
+    "updatedAt": "2026-12-30T21:05:53Z"
+  },
+  {
     "name": "CareerPilot AI",
     "category": "Career Development",
     "icon": "🧭",
