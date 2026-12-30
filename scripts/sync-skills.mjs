@@ -8,6 +8,12 @@ const headers = {
   ...(process.env.GITHUB_TOKEN ? { Authorization: 'Bearer ' + process.env.GITHUB_TOKEN } : {})
 };
 const featured = {
+  "uxpilot-ai-skill": {
+    "name": "UXPilot AI",
+    "category": "UX/UI Design",
+    "icon": "🎨",
+    "description": "AI-powered UX/UI design assistant for user research, wireframes, website and app interfaces, design systems, usability testing, accessibility, and user experience optimization."
+  },
   "pitchcraft-ai-skill": {
     "name": "PitchCraft AI",
     "category": "Presentation & Storytelling",
