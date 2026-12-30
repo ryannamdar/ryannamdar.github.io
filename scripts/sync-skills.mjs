@@ -8,6 +8,12 @@ const headers = {
   ...(process.env.GITHUB_TOKEN ? { Authorization: 'Bearer ' + process.env.GITHUB_TOKEN } : {})
 };
 const featured = {
+  "growthpilot-ai-skill": {
+    "name": "GrowthPilot AI",
+    "category": "Growth Strategy & Marketing",
+    "icon": "📈",
+    "description": "AI-powered growth strategist for customer acquisition, retention, conversion optimization, growth experiments, marketing analytics, and business scaling."
+  },
   "brandpilot-ai-skill": {
     "name": "BrandPilot AI",
     "category": "Brand Strategy & Identity",
