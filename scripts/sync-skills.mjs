@@ -8,6 +8,12 @@ const headers = {
   ...(process.env.GITHUB_TOKEN ? { Authorization: 'Bearer ' + process.env.GITHUB_TOKEN } : {})
 };
 const featured = {
+  "pitchcraft-ai-skill": {
+    "name": "PitchCraft AI",
+    "category": "Presentation & Storytelling",
+    "icon": "🎤",
+    "description": "AI presentation strategist for investor pitch decks, business presentations, sales proposals, slide storytelling, speaker notes, and professional presentation design."
+  },
   "careerpilot-ai-skill": {
     "name": "CareerPilot AI",
     "category": "Career Development",
