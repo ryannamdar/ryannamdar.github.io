@@ -8,6 +8,12 @@ const headers = {
   ...(process.env.GITHUB_TOKEN ? { Authorization: 'Bearer ' + process.env.GITHUB_TOKEN } : {})
 };
 const featured = {
+  "careerpilot-ai-skill": {
+    "name": "CareerPilot AI",
+    "category": "Career Development",
+    "icon": "🧭",
+    "description": "AI-powered career coach for resume optimization, job applications, interview preparation, career planning, LinkedIn profiles, and professional growth."
+  },
   "productpilot-ai-skill": {
     "name": "ProductPilot AI",
     "category": "Product Management",
