@@ -8,6 +8,12 @@ const headers = {
   ...(process.env.GITHUB_TOKEN ? { Authorization: 'Bearer ' + process.env.GITHUB_TOKEN } : {})
 };
 const featured = {
+  "brandpilot-ai-skill": {
+    "name": "BrandPilot AI",
+    "category": "Brand Strategy & Identity",
+    "icon": "✨",
+    "description": "AI-powered brand strategist for brand positioning, naming, identity development, messaging, visual direction, brand guidelines, and brand growth."
+  },
   "uxpilot-ai-skill": {
     "name": "UXPilot AI",
     "category": "UX/UI Design",
